@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Margins & Voices Resource Manifest",
+  "type": "object",
+  "required": [
+    "project",
+    "version",
+    "items",
+    "identifier_scheme",
+    "licence"
+  ],
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "minItems": 56,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "path",
+          "original_path",
+          "sha256",
+          "previous_id",
+          "licence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^MV-(LEARN|AAC)-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "original_path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "licence": {
+            "const": "CC-BY-4.0"
+          }
+        }
+      }
+    }
+  }
+}

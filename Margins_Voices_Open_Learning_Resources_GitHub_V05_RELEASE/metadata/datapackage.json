@@ -1,0 +1,32 @@
+{
+  "profile": "data-package",
+  "name": "margins-voices-open-learning",
+  "title": "Margins & Voices Open Learning Resources",
+  "version": "5.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "resource-catalogue",
+      "path": "manifest.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "resource-manifest",
+      "path": "manifest.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "identity-registry",
+      "path": "metadata/identity-registry.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

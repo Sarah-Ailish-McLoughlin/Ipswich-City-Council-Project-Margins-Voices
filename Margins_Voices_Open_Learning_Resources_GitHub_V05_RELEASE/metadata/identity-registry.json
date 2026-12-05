@@ -1,0 +1,510 @@
+{
+  "version": "1.0",
+  "assignment_policy": "Permanent IDs; do not regenerate or reuse; no content-hash-derived primary identifiers",
+  "resources": [
+    {
+      "id": "MV-LEARN-001",
+      "type": "LEARN",
+      "title": "Create Change workbook",
+      "canonical_path": "resources/learning/MV-LEARN-001--create-change-workbook.pdf",
+      "original_path": "Learning and Teaching Resources/Create Change workbook.pdf",
+      "previous_id": "EL-LTR-58816f9a5bffbefc",
+      "sha256": "58816f9a5bffbefc2cff4f680f3eca0cfee5e7651357f646906e44ce9a612bac"
+    },
+    {
+      "id": "MV-LEARN-002",
+      "type": "LEARN",
+      "title": "EL-FREE-ZINES-01 — Start Here — v02 (1)",
+      "canonical_path": "resources/learning/MV-LEARN-002--el-free-zines-01-start-here-v02.pdf",
+      "original_path": "Learning and Teaching Resources/EL-FREE-ZINES-01 — Start Here — v02 (1).pdf",
+      "previous_id": "EL-LTR-0c1821f77f47a4b2",
+      "sha256": "0c1821f77f47a4b21559207271ae539a8d03c28fc9c0c8acf65cf1f6f5c1c294"
+    },
+    {
+      "id": "MV-LEARN-003",
+      "type": "LEARN",
+      "title": "EL-FREE-ZINES-02 — The Evolution of Voice — BOOKLET — v04 (1)",
+      "canonical_path": "resources/learning/MV-LEARN-003--el-free-zines-02-the-evolution-of-voice-booklet-v04.pdf",
+      "original_path": "Learning and Teaching Resources/EL-FREE-ZINES-02 — The Evolution of Voice — BOOKLET — v04 (1).pdf",
+      "previous_id": "EL-LTR-b7579b6324acfa14",
+      "sha256": "b7579b6324acfa14c13ea68a4f22f8c9330f63a4d6c470cb4a98a76efa7a4422"
+    },
+    {
+      "id": "MV-LEARN-004",
+      "type": "LEARN",
+      "title": "EL-FREE-ZINES-04 — Your Voice Matters (1)",
+      "canonical_path": "resources/learning/MV-LEARN-004--el-free-zines-04-your-voice-matters.pdf",
+      "original_path": "Learning and Teaching Resources/EL-FREE-ZINES-04 — Your Voice Matters (1).pdf",
+      "previous_id": "EL-LTR-51bb726ac3cf4ba3",
+      "sha256": "51bb726ac3cf4ba3c30bd5c833036cf29ee865e7756676f8936a81d986035e89"
+    },
+    {
+      "id": "MV-LEARN-005",
+      "type": "LEARN",
+      "title": "Go Digital learning workbook",
+      "canonical_path": "resources/learning/MV-LEARN-005--go-digital-learning-workbook.pdf",
+      "original_path": "Learning and Teaching Resources/Go Digital learning workbook.pdf",
+      "previous_id": "EL-LTR-da4d998f9a78b48e",
+      "sha256": "da4d998f9a78b48edfca983953a4e4bf2745eb85c4bdd58635c59f5a25832e05"
+    },
+    {
+      "id": "MV-LEARN-006",
+      "type": "LEARN",
+      "title": "Make Your Own Zine workbook",
+      "canonical_path": "resources/learning/MV-LEARN-006--make-your-own-zine-workbook.pdf",
+      "original_path": "Learning and Teaching Resources/Make Your Own Zine workbook.pdf",
+      "previous_id": "EL-LTR-6ad438ac7f29ecad",
+      "sha256": "6ad438ac7f29ecadc03d94c240abd658e17a598776b19c3b10900e7e274b4bbd"
+    },
+    {
+      "id": "MV-LEARN-007",
+      "type": "LEARN",
+      "title": "Your Story, Your Rights workbook",
+      "canonical_path": "resources/learning/MV-LEARN-007--your-story-your-rights-workbook.pdf",
+      "original_path": "Learning and Teaching Resources/Your Story, Your Rights workbook.pdf",
+      "previous_id": "EL-LTR-e2cf724b0c15884e",
+      "sha256": "e2cf724b0c15884ed48fec52998785c93aff48ac5eb02047fda832ccdb89af66"
+    },
+    {
+      "id": "MV-LEARN-008",
+      "type": "LEARN",
+      "title": "Zines Changed the World learning guide (1)",
+      "canonical_path": "resources/learning/MV-LEARN-008--zines-changed-the-world-learning-guide.pdf",
+      "original_path": "Learning and Teaching Resources/Zines Changed the World learning guide (1).pdf",
+      "previous_id": "EL-LTR-270ecbe88ea54dbc",
+      "sha256": "270ecbe88ea54dbc1e7f38509c45b3c714ac0d914a801d7e605684e79b6a0751"
+    },
+    {
+      "id": "MV-LEARN-009",
+      "type": "LEARN",
+      "title": "Zines for Everyone workbook",
+      "canonical_path": "resources/learning/MV-LEARN-009--zines-for-everyone-workbook.pdf",
+      "original_path": "Learning and Teaching Resources/Zines for Everyone workbook.pdf",
+      "previous_id": "EL-LTR-b7782e672ac245c5",
+      "sha256": "b7782e672ac245c51ec53a95203b8ac26fbd8aa1668594f82825094a5f360601"
+    },
+    {
+      "id": "MV-AAC-001",
+      "type": "AAC",
+      "title": "EL-ZINE-Aac-Choice-v01",
+      "canonical_path": "resources/aac/MV-AAC-001--el-zine-aac-choice-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Aac-Choice-v01.png",
+      "previous_id": "EL-LTR-993be12d9ae57687",
+      "sha256": "993be12d9ae5768730a11243e7e7c9a0bfaa516bf6039d26444b4275bae2452a"
+    },
+    {
+      "id": "MV-AAC-002",
+      "type": "AAC",
+      "title": "EL-ZINE-Add-Alt-Text-v01",
+      "canonical_path": "resources/aac/MV-AAC-002--el-zine-add-alt-text-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Add-Alt-Text-v01.png",
+      "previous_id": "EL-LTR-010e902f48915294",
+      "sha256": "010e902f4891529462499d17e2773380855c6b6ebb51e8f0197924e3bacb826a"
+    },
+    {
+      "id": "MV-AAC-003",
+      "type": "AAC",
+      "title": "EL-ZINE-Ai-Permission-v02",
+      "canonical_path": "resources/aac/MV-AAC-003--el-zine-ai-permission-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Ai-Permission-v02.png",
+      "previous_id": "EL-LTR-ea1e65d73d223d9f",
+      "sha256": "ea1e65d73d223d9f13d7e61f594e9658477ccc64b89420530622094c63f1eb26"
+    },
+    {
+      "id": "MV-AAC-004",
+      "type": "AAC",
+      "title": "EL-ZINE-Arrange-Pages-v02",
+      "canonical_path": "resources/aac/MV-AAC-004--el-zine-arrange-pages-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Arrange-Pages-v02.png",
+      "previous_id": "EL-LTR-c4d53cb4006f5269",
+      "sha256": "c4d53cb4006f5269e667d5d19e25019c49550fbc764ab5bdb020a603edcfce43"
+    },
+    {
+      "id": "MV-AAC-005",
+      "type": "AAC",
+      "title": "EL-ZINE-Ask-Permission-v02",
+      "canonical_path": "resources/aac/MV-AAC-005--el-zine-ask-permission-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Ask-Permission-v02.png",
+      "previous_id": "EL-LTR-f4c6984208a40603",
+      "sha256": "f4c6984208a40603e5b1e62396ebe4def589245d27c08b869e85a722a187f7d3"
+    },
+    {
+      "id": "MV-AAC-006",
+      "type": "AAC",
+      "title": "EL-ZINE-Ask-Reader-For-Feedback-v01",
+      "canonical_path": "resources/aac/MV-AAC-006--el-zine-ask-reader-for-feedback-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Ask-Reader-For-Feedback-v01.png",
+      "previous_id": "EL-LTR-56e330bce43bcfe1",
+      "sha256": "56e330bce43bcfe1c89eebcd1a65b06ded8db1dd1c3b077c71c950a818cd993d"
+    },
+    {
+      "id": "MV-AAC-007",
+      "type": "AAC",
+      "title": "EL-ZINE-Check-Contrast-v01",
+      "canonical_path": "resources/aac/MV-AAC-007--el-zine-check-contrast-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Check-Contrast-v01.png",
+      "previous_id": "EL-LTR-18b0e23b728a354a",
+      "sha256": "18b0e23b728a354ab8d37d4e4d3f19e5bf7c752c236a660023961a9562991099"
+    },
+    {
+      "id": "MV-AAC-008",
+      "type": "AAC",
+      "title": "EL-ZINE-Check-Digital-Links-v01",
+      "canonical_path": "resources/aac/MV-AAC-008--el-zine-check-digital-links-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Check-Digital-Links-v01.png",
+      "previous_id": "EL-LTR-6f0d677a8784de9b",
+      "sha256": "6f0d677a8784de9bce56465d8cd60eeddfb240ca7d9400f6ef824d21b7bced4d"
+    },
+    {
+      "id": "MV-AAC-009",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Author-Name-v02",
+      "canonical_path": "resources/aac/MV-AAC-009--el-zine-choose-author-name-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Author-Name-v02.png",
+      "previous_id": "EL-LTR-c0bc004515e66c1c",
+      "sha256": "c0bc004515e66c1cb518f146188b706836c62257bf89da497ca6495c187c35de"
+    },
+    {
+      "id": "MV-AAC-010",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Community-Audience-v01",
+      "canonical_path": "resources/aac/MV-AAC-010--el-zine-choose-community-audience-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Community-Audience-v01.png",
+      "previous_id": "EL-LTR-5b3446ba380ca92b",
+      "sha256": "5b3446ba380ca92b17de9c32e3b0712406ddb89244285455ef87a0307d83d127"
+    },
+    {
+      "id": "MV-AAC-011",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Message-v01",
+      "canonical_path": "resources/aac/MV-AAC-011--el-zine-choose-message-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Message-v01.png",
+      "previous_id": "EL-LTR-0263af30d5ead3a2",
+      "sha256": "0263af30d5ead3a2977f8697675eeb67837b596608ee4b8ee256f6984af97a9f"
+    },
+    {
+      "id": "MV-AAC-012",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Next-Step-v01",
+      "canonical_path": "resources/aac/MV-AAC-012--el-zine-choose-next-step-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Next-Step-v01.png",
+      "previous_id": "EL-LTR-caf9bac9c6503994",
+      "sha256": "caf9bac9c6503994792964c70b975f63597645192ccacd86ec8a9494c7212e3d"
+    },
+    {
+      "id": "MV-AAC-013",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Not-To-Share-v01",
+      "canonical_path": "resources/aac/MV-AAC-013--el-zine-choose-not-to-share-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Not-To-Share-v01.png",
+      "previous_id": "EL-LTR-5f39357b3751dfd8",
+      "sha256": "5f39357b3751dfd8469ce25b069bf321e3f34f4398c956b09ddf939a43480cce"
+    },
+    {
+      "id": "MV-AAC-014",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Privacy-v01",
+      "canonical_path": "resources/aac/MV-AAC-014--el-zine-choose-privacy-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Privacy-v01.png",
+      "previous_id": "EL-LTR-99eb68ce24f7c1e4",
+      "sha256": "99eb68ce24f7c1e47c90110e9f4a42a84648aac897fb7aca8eebde6e0475dcf8"
+    },
+    {
+      "id": "MV-AAC-015",
+      "type": "AAC",
+      "title": "EL-ZINE-Choose-Reader-v01 (1)",
+      "canonical_path": "resources/aac/MV-AAC-015--el-zine-choose-reader-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Choose-Reader-v01 (1).png",
+      "previous_id": "EL-LTR-5a052bffc19ea0cd",
+      "sha256": "5a052bffc19ea0cd082b631ac7ab5dcab17b33f9784281859818333ccc13b2e5"
+    },
+    {
+      "id": "MV-AAC-016",
+      "type": "AAC",
+      "title": "EL-ZINE-Community-Newsletter-v01",
+      "canonical_path": "resources/aac/MV-AAC-016--el-zine-community-newsletter-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Community-Newsletter-v01.png",
+      "previous_id": "EL-LTR-f7460bbb547a1fd9",
+      "sha256": "f7460bbb547a1fd9f4223854d2166156641057dc43e4ff1bdc0b98f0a8725998"
+    },
+    {
+      "id": "MV-AAC-017",
+      "type": "AAC",
+      "title": "EL-ZINE-Community-Voices-v01",
+      "canonical_path": "resources/aac/MV-AAC-017--el-zine-community-voices-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Community-Voices-v01.png",
+      "previous_id": "EL-LTR-23bb8a13fbd890c6",
+      "sha256": "23bb8a13fbd890c66d5315103bd506a278f2088e3e9851f1d12168de0f101946"
+    },
+    {
+      "id": "MV-AAC-018",
+      "type": "AAC",
+      "title": "EL-ZINE-Compare-Sources-v01",
+      "canonical_path": "resources/aac/MV-AAC-018--el-zine-compare-sources-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Compare-Sources-v01.png",
+      "previous_id": "EL-LTR-10d1fb2485a532d9",
+      "sha256": "10d1fb2485a532d9571453c8ef438d751007d74fa11a606ddbb27d8d280eba72"
+    },
+    {
+      "id": "MV-AAC-019",
+      "type": "AAC",
+      "title": "EL-ZINE-Create-Digital-Page-v01",
+      "canonical_path": "resources/aac/MV-AAC-019--el-zine-create-digital-page-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Create-Digital-Page-v01.png",
+      "previous_id": "EL-LTR-df10c86985313973",
+      "sha256": "df10c8698531397361c79be64fda468f4585d18076900149e2d09ad912bae14d"
+    },
+    {
+      "id": "MV-AAC-020",
+      "type": "AAC",
+      "title": "EL-ZINE-Creative-Ownership-v01",
+      "canonical_path": "resources/aac/MV-AAC-020--el-zine-creative-ownership-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Creative-Ownership-v01.png",
+      "previous_id": "EL-LTR-a142972d204c9898",
+      "sha256": "a142972d204c9898640913b93eff6419c1b2a14d5b4bdb494adc495a8389af3f"
+    },
+    {
+      "id": "MV-AAC-021",
+      "type": "AAC",
+      "title": "EL-ZINE-Credit-Creator-v01",
+      "canonical_path": "resources/aac/MV-AAC-021--el-zine-credit-creator-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Credit-Creator-v01.png",
+      "previous_id": "EL-LTR-9026abc5253f1d1c",
+      "sha256": "9026abc5253f1d1cdd1ac0cf018998522666cb3b7b0dbd258ec836893bdbd25c"
+    },
+    {
+      "id": "MV-AAC-022",
+      "type": "AAC",
+      "title": "EL-ZINE-Cut-Paper-v02",
+      "canonical_path": "resources/aac/MV-AAC-022--el-zine-cut-paper-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Cut-Paper-v02.png",
+      "previous_id": "EL-LTR-cb311740a44f0331",
+      "sha256": "cb311740a44f03319d80eddec62fb3d2cb7ff00363b52da02ba148ca9e6b52f3"
+    },
+    {
+      "id": "MV-AAC-023",
+      "type": "AAC",
+      "title": "EL-ZINE-Digital-Publication-v01",
+      "canonical_path": "resources/aac/MV-AAC-023--el-zine-digital-publication-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Digital-Publication-v01.png",
+      "previous_id": "EL-LTR-dad99b27d31ccec7",
+      "sha256": "dad99b27d31ccec7bf37c7ee7c4c86e9f15d81440b092f7e5c487340ee3bc8b1"
+    },
+    {
+      "id": "MV-AAC-024",
+      "type": "AAC",
+      "title": "EL-ZINE-Draw-A-Picture-v01",
+      "canonical_path": "resources/aac/MV-AAC-024--el-zine-draw-a-picture-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Draw-A-Picture-v01.png",
+      "previous_id": "EL-LTR-d6b0bf98d474b6f0",
+      "sha256": "d6b0bf98d474b6f01dd9880e65b8164f262a1bb164a9a3e58f02875dd6386acc"
+    },
+    {
+      "id": "MV-AAC-025",
+      "type": "AAC",
+      "title": "EL-ZINE-Explore-Zine-Formats-v01 (1)",
+      "canonical_path": "resources/aac/MV-AAC-025--el-zine-explore-zine-formats-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Explore-Zine-Formats-v01 (1).png",
+      "previous_id": "EL-LTR-ea308da249f8370d",
+      "sha256": "ea308da249f8370dfeb8043f1e7ad992c4dc89e785f6bc46a64b1da5eef0c661"
+    },
+    {
+      "id": "MV-AAC-026",
+      "type": "AAC",
+      "title": "EL-ZINE-Express-An-Idea-v01",
+      "canonical_path": "resources/aac/MV-AAC-026--el-zine-express-an-idea-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Express-An-Idea-v01.png",
+      "previous_id": "EL-LTR-c39f714d986c6bd4",
+      "sha256": "c39f714d986c6bd46c448cf143e725904923bfd3003a7ad65485f96d52dec69e"
+    },
+    {
+      "id": "MV-AAC-027",
+      "type": "AAC",
+      "title": "EL-ZINE-Fold-Paper-v01",
+      "canonical_path": "resources/aac/MV-AAC-027--el-zine-fold-paper-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Fold-Paper-v01.png",
+      "previous_id": "EL-LTR-e4bb4e6b697d5082",
+      "sha256": "e4bb4e6b697d508284ba5d90a1f18738fa06f7a6e1b2c25735e1b14b144a93f5"
+    },
+    {
+      "id": "MV-AAC-028",
+      "type": "AAC",
+      "title": "EL-ZINE-Handwritten-Booklet-v01",
+      "canonical_path": "resources/aac/MV-AAC-028--el-zine-handwritten-booklet-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Handwritten-Booklet-v01.png",
+      "previous_id": "EL-LTR-57d0a404674da786",
+      "sha256": "57d0a404674da786ff52e9d49cb1083649ad92632a3361dabefaaa026d13e4fb"
+    },
+    {
+      "id": "MV-AAC-029",
+      "type": "AAC",
+      "title": "EL-ZINE-Historical-Source-v01",
+      "canonical_path": "resources/aac/MV-AAC-029--el-zine-historical-source-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Historical-Source-v01.png",
+      "previous_id": "EL-LTR-ec9ebd6953ff5eb8",
+      "sha256": "ec9ebd6953ff5eb8688d84eafc71ae32979d525eac15992a27e7799d9e894709"
+    },
+    {
+      "id": "MV-AAC-030",
+      "type": "AAC",
+      "title": "EL-ZINE-Independent-Publisher-v01",
+      "canonical_path": "resources/aac/MV-AAC-030--el-zine-independent-publisher-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Independent-Publisher-v01.png",
+      "previous_id": "EL-LTR-c528584465324ce1",
+      "sha256": "c528584465324ce1f53574bb095548395a3aca79770bc50187c1e28d586d3424"
+    },
+    {
+      "id": "MV-AAC-031",
+      "type": "AAC",
+      "title": "EL-ZINE-Keep-Private-v01",
+      "canonical_path": "resources/aac/MV-AAC-031--el-zine-keep-private-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Keep-Private-v01.png",
+      "previous_id": "EL-LTR-3442b942877df464",
+      "sha256": "3442b942877df4649a2293be500b2683c4417fd49f36cc6fa7fac6062398a765"
+    },
+    {
+      "id": "MV-AAC-032",
+      "type": "AAC",
+      "title": "EL-ZINE-Keyboard-Navigation-v01",
+      "canonical_path": "resources/aac/MV-AAC-032--el-zine-keyboard-navigation-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Keyboard-Navigation-v01.png",
+      "previous_id": "EL-LTR-37f0467aef427858",
+      "sha256": "37f0467aef42785864d45f1ddd62f0228fa583e431d3a1ce4c0fb9ad83942f66"
+    },
+    {
+      "id": "MV-AAC-033",
+      "type": "AAC",
+      "title": "EL-ZINE-Large-Print-v02",
+      "canonical_path": "resources/aac/MV-AAC-033--el-zine-large-print-v02.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Large-Print-v02.png",
+      "previous_id": "EL-LTR-a7357d5681644ee6",
+      "sha256": "a7357d5681644ee60d3b04f50b29f23ae8b3068af931fbe9f78c2cbdd32faee3"
+    },
+    {
+      "id": "MV-AAC-034",
+      "type": "AAC",
+      "title": "EL-ZINE-Listen-To-Feedback-v01",
+      "canonical_path": "resources/aac/MV-AAC-034--el-zine-listen-to-feedback-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Listen-To-Feedback-v01.png",
+      "previous_id": "EL-LTR-5f85ad0194a6818d",
+      "sha256": "5f85ad0194a6818d16f9e1ee4e3c40fcfc3669675fff450871628ecf0c1415ba"
+    },
+    {
+      "id": "MV-AAC-035",
+      "type": "AAC",
+      "title": "EL-ZINE-Photocopier-v01",
+      "canonical_path": "resources/aac/MV-AAC-035--el-zine-photocopier-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Photocopier-v01.png",
+      "previous_id": "EL-LTR-356605dcdde4197c",
+      "sha256": "356605dcdde4197cb2e239df0b431cd9b5319da533cff7475fd4e57f95f23cb6"
+    },
+    {
+      "id": "MV-AAC-036",
+      "type": "AAC",
+      "title": "EL-ZINE-Plan-Page-Layout-v01",
+      "canonical_path": "resources/aac/MV-AAC-036--el-zine-plan-page-layout-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Plan-Page-Layout-v01.png",
+      "previous_id": "EL-LTR-5ecc46ea45c9f199",
+      "sha256": "5ecc46ea45c9f199d40ba91f1d04f2a469d2fb264870619140c0e7b1dc2b8ae4"
+    },
+    {
+      "id": "MV-AAC-037",
+      "type": "AAC",
+      "title": "EL-ZINE-Printing-Press-v01",
+      "canonical_path": "resources/aac/MV-AAC-037--el-zine-printing-press-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Printing-Press-v01.png",
+      "previous_id": "EL-LTR-891e945586fd67f2",
+      "sha256": "891e945586fd67f272c061de960cfaebaa51c6da6c47c0f263b82ffc87aa6b14"
+    },
+    {
+      "id": "MV-AAC-038",
+      "type": "AAC",
+      "title": "EL-ZINE-Proofread-Before-Publishing-v01 (1)",
+      "canonical_path": "resources/aac/MV-AAC-038--el-zine-proofread-before-publishing-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Proofread-Before-Publishing-v01 (1).png",
+      "previous_id": "EL-LTR-d78b2fa5b6843db8",
+      "sha256": "d78b2fa5b6843db80df8629d4211dac565f7835a487fa9cd87dbdfe9a7e39d55"
+    },
+    {
+      "id": "MV-AAC-039",
+      "type": "AAC",
+      "title": "EL-ZINE-Publishing-Barrier-v01",
+      "canonical_path": "resources/aac/MV-AAC-039--el-zine-publishing-barrier-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Publishing-Barrier-v01.png",
+      "previous_id": "EL-LTR-3451a293d311a39d",
+      "sha256": "3451a293d311a39d41cdb9c17de592ecd671ff56e29d71840a4a5b9a619feb41"
+    },
+    {
+      "id": "MV-AAC-040",
+      "type": "AAC",
+      "title": "EL-ZINE-Reflect-On-Outcome-v01",
+      "canonical_path": "resources/aac/MV-AAC-040--el-zine-reflect-on-outcome-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Reflect-On-Outcome-v01.png",
+      "previous_id": "EL-LTR-463fe0b0a0fb597e",
+      "sha256": "463fe0b0a0fb597e2fade9f1f877833b591621ac62f45926ecd8973107755f1d"
+    },
+    {
+      "id": "MV-AAC-041",
+      "type": "AAC",
+      "title": "EL-ZINE-Save-A-File-v01",
+      "canonical_path": "resources/aac/MV-AAC-041--el-zine-save-a-file-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Save-A-File-v01.png",
+      "previous_id": "EL-LTR-2d04b6e51f4a791f",
+      "sha256": "2d04b6e51f4a791f19490ffd9fce6ee4251158830afb7a4c33d77a6df5f69371"
+    },
+    {
+      "id": "MV-AAC-042",
+      "type": "AAC",
+      "title": "EL-ZINE-Select-Useful-Image-v01 (1)",
+      "canonical_path": "resources/aac/MV-AAC-042--el-zine-select-useful-image-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Select-Useful-Image-v01 (1).png",
+      "previous_id": "EL-LTR-092d5500681cef0d",
+      "sha256": "092d5500681cef0d128357f6b36cff7b9f69564ac3e1af4683d37252c5e62629"
+    },
+    {
+      "id": "MV-AAC-043",
+      "type": "AAC",
+      "title": "EL-ZINE-Share-A-Zine-v01",
+      "canonical_path": "resources/aac/MV-AAC-043--el-zine-share-a-zine-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Share-A-Zine-v01.png",
+      "previous_id": "EL-LTR-89140a7da40f6a83",
+      "sha256": "89140a7da40f6a8313f2a4c296fd93f28f97781c6bdee610b2dd1e9d4c378a66"
+    },
+    {
+      "id": "MV-AAC-044",
+      "type": "AAC",
+      "title": "EL-ZINE-Tactile-Page-v01",
+      "canonical_path": "resources/aac/MV-AAC-044--el-zine-tactile-page-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Tactile-Page-v01.png",
+      "previous_id": "EL-LTR-b6dbd47142e65564",
+      "sha256": "b6dbd47142e655642acc30f15d93198eca5cb2e8c3880db4004178e7f17f80a1"
+    },
+    {
+      "id": "MV-AAC-045",
+      "type": "AAC",
+      "title": "EL-ZINE-Withdraw-Sharing-Permission-v01",
+      "canonical_path": "resources/aac/MV-AAC-045--el-zine-withdraw-sharing-permission-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Withdraw-Sharing-Permission-v01.png",
+      "previous_id": "EL-LTR-8bb995ed14f61434",
+      "sha256": "8bb995ed14f61434080ecc1b76ca7210a6801eb5942f1fc7556142be135e74a7"
+    },
+    {
+      "id": "MV-AAC-046",
+      "type": "AAC",
+      "title": "EL-ZINE-Write-A-Caption-v01",
+      "canonical_path": "resources/aac/MV-AAC-046--el-zine-write-a-caption-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Write-A-Caption-v01.png",
+      "previous_id": "EL-LTR-01bd901ea3f32f4b",
+      "sha256": "01bd901ea3f32f4b5974bde8ab5abc45cd08f78354f1d45f7aec1f77ecbb9de2"
+    },
+    {
+      "id": "MV-AAC-047",
+      "type": "AAC",
+      "title": "EL-ZINE-Write-Image-Description-v01 (1)",
+      "canonical_path": "resources/aac/MV-AAC-047--el-zine-write-image-description-v01.png",
+      "original_path": "Learning and Teaching Resources/AAC ICONS/EL-ZINE-Write-Image-Description-v01 (1).png",
+      "previous_id": "EL-LTR-86acc0c7c1a84084",
+      "sha256": "86acc0c7c1a840841df6d45d4e72ef06e32cc8d8c43297379ceec3908df2d1c6"
+    }
+  ]
+}
