@@ -1,0 +1,106 @@
+﻿source,status,matches_or_error
+AGENTS.md,no match,0
+README.txt,no match,0
+REQUIREMENTS.md,no match,0
+START_HERE.html,matched,8
+collection/RW-04ba0fdee71f2721/README.txt,no match,0
+collection/RW-056ce6a25d1193d1/July–December 2005 4ZZZ programme guide.pdf,no match,0
+collection/RW-0c04724a4c8720ab/reconciliation-report.json,no match,0
+collection/RW-0cbf680e296999f3/image_manifest.json,no match,0
+collection/RW-260b7a68032a1292/RTaugust89.pdf,no extractable text,0
+collection/RW-2f13d06c76145480/visual-adjudication.csv,no match,0
+collection/RW-3798c25a10426c32/MarketDays.pdf,no extractable text,0
+collection/RW-3eab15dbf4127644/rollo-media--3eab15dbf4.html,no match,0
+collection/RW-49e241ab918505f3/image_manifest.csv,no match,0
+collection/RW-4b37ad2a9394b511/image_manifest.csv,no match,0
+collection/RW-57979726d72fe2e4/recovery.json,no match,0
+collection/RW-5930bb7ad2071f90/image_manifest.json,no match,0
+collection/RW-5e66fb19db5af400/Request design export.html,no match,0
+collection/RW-5f6b98ce9c8bd770/asset-catalogue.csv,no match,0
+collection/RW-68f814ee0674d19d/image_catalogue.json,no match,0
+collection/RW-6f2feb0cc6dffb50/README.md,no match,0
+collection/RW-7427ad32cac5b9e0/image_manifest.csv,no match,0
+collection/RW-76891c158711dcf5/image-manifest.csv,no match,0
+collection/RW-82678bb66a87b29f/RTmay90.pdf,no extractable text,0
+collection/RW-8e6b176171c9ccec/Ipswich and the Bremer Music Scene.pdf,matched,140
+collection/RW-93f201ea19d7ac96/runner.html,no match,0
+collection/RW-9ec128221ccc802c/rollo-downloads--9ec128221c.html,no match,0
+collection/RW-a2800bcc7d784b00/upload-gap-register.csv,no match,0
+collection/RW-a8764f48b33d3698/image_catalogue.csv,no match,0
+collection/RW-b5f23d8474f6007d/RTdecember89.pdf,no extractable text,0
+collection/RW-ba3d5b918aad9282/url-mapping.json,no match,0
+collection/RW-c0817a4501cf319b/document-relationships.csv,no match,0
+collection/RW-c6a57799d374e8f5/README.txt,no match,0
+collection/RW-cc0bb8d9a9489928/readme--cc0bb8d9a9.md,no match,0
+collection/RW-cd01f8939602881d/download-rollo-tributes--cd01f89396.html,no match,0
+collection/RW-d21130a35d9da89c/RTsummer96.pdf,no extractable text,0
+collection/RW-d4bc04f24a7cb4fb/asset-catalogue.json,no match,0
+collection/RW-d5a3ba57ee7d62dc/image_manifest.csv,no match,0
+collection/RW-d94e0e298145429b/complete-artwork-manifest.csv,no match,0
+collection/RW-e44c597056bb98d0/image_manifest.json,no match,0
+collection/RW-e99b5380458679b8/rollos-world--e99b538045.html,no match,0
+collection/RW-fa544dfd26e36feb/receipt.json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (1).csv,matched,8
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (1).json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (1).txt,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (2).json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (3).json,matched,20
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/CANON IMAGE LINKS rollorollason-folder-inventory (4).json,matched,20
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_AUDIT_SUMMARY.json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_AUDIT_SUMMARY_V2.json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_AUDIT_SUMMARY_V3.json,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_LIVE_MEDIA_INVENTORY_V3.csv,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_LIVE_RETIREMENT_CANDIDATES.csv,no match,0
+evidence/ROLLO ONCORD INTEGRATION DOCUMENTATION.zip!/ROLLO ONCORD INTEGRATION DOCUMENTATION/ROLLOS_WORLD_MEDIA_RETRIEVAL_DIAGNOSTIC.json,no match,0
+evidence/RW_REG06_Reconciled_Catalogue.zip!/asset-catalogue.csv,matched,4
+evidence/RW_REG06_Reconciled_Catalogue.zip!/reconciliation-report.json,no match,0
+evidence/RW_REG06_Reconciled_Catalogue.zip!/asset-catalogue.json,matched,4
+evidence/RW_attribution_receipt.docx,matched,5
+evidence/Rollos_Oncord_Gap_Register_V2.csv,no match,0
+evidence/Rollos_World_Broken_Link_Register.csv,no match,0
+evidence/rollorollasonc-pages-export (3)(1).zip!/website_pages.json,matched,56
+media/asset-catalogue.json,matched,4
+media/reconciliation-report.json,no match,0
+metadata/README.txt,no match,0
+metadata/collection-index.csv,matched,4
+metadata/collection-index.json,matched,4
+metadata/evidence/RW_REG06_poster_attribution_delta.csv,no match,0
+metadata/evidence/original/asset-catalogue.json,matched,4
+metadata/evidence/original/reconciliation-report.json,no match,0
+metadata/funding-opportunities.csv,matched,4
+metadata/funding-opportunities.json,matched,4
+metadata/historical-findings.csv,no match,0
+metadata/historical-findings.json,no match,0
+metadata/manifest.json,no match,0
+metadata/portable-bindings.json,matched,2
+metadata/registers.json,matched,5
+metadata/research-gaps.csv,no match,0
+metadata/research-gaps.json,no match,0
+metadata/source-occurrences.json,matched,4
+navigation/brisbane-city.html,no match,0
+navigation/contributors.csv,matched,1
+navigation/contributors.json,matched,1
+navigation/document-alternatives.json,no match,0
+navigation/document-text/RW-056ce6a25d1193d1.txt,no match,0
+navigation/document-text/RW-8e6b176171c9ccec.txt,matched,142
+navigation/documents.html,matched,2
+navigation/events.csv,no match,0
+navigation/events.json,no match,0
+navigation/funding-packs.csv,matched,9
+navigation/funding-packs.json,matched,9
+navigation/geography.csv,matched,5
+navigation/geography.html,matched,5
+navigation/geography.json,matched,9
+navigation/history.html,no match,0
+navigation/ipswich-city.html,matched,12
+navigation/original-manifest.json,matched,2
+navigation/people.html,matched,1
+navigation/registers.html,matched,5
+navigation/relationships.csv,no match,0
+navigation/relationships.json,no match,0
+navigation/timeline.json,no match,0
+navigation/works.csv,no match,0
+navigation/works.json,no match,0
+VERIFICATION.md,matched,1
+metadata/requirements-status.csv,matched,10
+manifest.json,matched,3

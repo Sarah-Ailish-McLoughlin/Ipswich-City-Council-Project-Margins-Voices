@@ -1,0 +1,49 @@
+{
+  "baseline_file_count": 36,
+  "unchanged_payloads": {
+    "inspection-log.csv": "28d41f9a193564c615de9f5d3ff3775f1415871ffc6339e1332294a6adeb1fe1",
+    "heritage-source-links.csv": "cb19172729890e8ea561d1e291508c78345f30dc6e61d372da5d2e597637aedd",
+    "keyword-evidence.csv": "947ffba79dc7f8e36bca57844481cdbfc74b59bac5d353519a96d649a31ae0d5",
+    "metadata/funding-opportunities.csv": "324fede257a137bf0d07b336dfa61d9720d75a3da3a97bd2f84af3dd06ddd2c7",
+    "collection/RW-8e6b176171c9ccec/Ipswich and the Bremer Music Scene.pdf": "8e6b176171c9ccecb6592408b82636232dd69d9102f920a57884267d85805f0a",
+    "sources/d7ca0af60454/RW_attribution_receipt.docx": "d7ca0af60454fec852205fffd89d5b92c7bda93b2ccdc55c48966879dcb55b74",
+    "sources/8e6b176171c9/page-002.png": "5e1c8bc3860c2a3f4cf8a1f5d23bc2b27ba4c5c1c4db406bab5d305a140c8251",
+    "sources/8e6b176171c9/page-001.png": "9c15fdafb64c5c889feaf322a8fcde796c71684b32c00407143de92268c35712",
+    "sources/8e6b176171c9/page-006.png": "e2f61b6d7f0f74d0e26f762d99690ff231b98c22408bd12e6d2ceb483ce5089a",
+    "sources/8e6b176171c9/page-010.png": "a8e11ecaa9d3990b7cf91f9278e0bc4c8408e4994ea7fd2ccd6b78fb1ccbd0d8",
+    "sources/8e6b176171c9/page-008.png": "35ba324d5768ba2f9a9a1bb9f313b49ec6b6fad305c76314a260e1a09e55c5bf",
+    "sources/8e6b176171c9/page-009.png": "08a5c41a4cbb332f2628d977331414a444683bb2d7d1df9bbc54952fad4e3af8",
+    "sources/8e6b176171c9/page-011.png": "d17b28bb70a09504c2bf3b516789c0f128267278a95899a998119226005875e9",
+    "sources/8e6b176171c9/page-005.png": "45ca3ed7c377d00b40d73e0e04e2c3f48facb4f202e8be19b99fa5a9dc768a1b",
+    "sources/8e6b176171c9/page-013.png": "4091c908acb47bbf98db01360b67af55903d0cf7c83862a9aa47208c485fe6b6",
+    "sources/8e6b176171c9/page-014.png": "82db55bb1e767ef1cf56817d3fcaa5119d2f29c49932fe19fcbfbce93a1107ca",
+    "sources/8e6b176171c9/page-003.png": "ed9bfddcf14de9967f32017047871424ff6f0afdac82526135f44a224ec0e1c7",
+    "sources/8e6b176171c9/page-015.png": "a2a26d12ab9f31c510e1559fbcba8a28040bec99e5e5ffc188e38057974c5cbf",
+    "sources/8e6b176171c9/page-004.png": "feeaa0a514db08d026cc5afc48e1c7c91f086a87e17863494edcabd450a1dd8a",
+    "sources/8e6b176171c9/page-012.png": "6ac859cc49debc8adecdb8d8e850d25b15f5f0a75291853bd7e6ef2597afdcf0",
+    "sources/8e6b176171c9/page-007.png": "6ff936416232a3af86bb3d30f38074e341c7deef2c2c34382026fbbb61f749ac",
+    "navigation/document-text/RW-8e6b176171c9ccec.txt": "693e3b5462ef8227fde0f333aabd1e86bdd10274a45325c073124fc1d6d8f4f4",
+    "review-only/RW-82678bb66a87b29f/RTmay90.pdf": "82678bb66a87b29fa5b4d5e5aae6f7f41e7ef73ec2ee78788380963643244543",
+    "review-only/RW-056ce6a25d1193d1/July–December 2005 4ZZZ programme guide.pdf": "056ce6a25d1193d1e7fab4ce4b820aee46d3d530af7182ae2c4d882a971683db",
+    "review-only/RW-260b7a68032a1292/RTaugust89.pdf": "260b7a68032a1292478e707704f1314f0c0f4e22ec7e1947e8279547f56f0a05",
+    "review-only/RW-b5f23d8474f6007d/RTdecember89.pdf": "b5f23d8474f6007dd4a462e0a41db9031180c7063acff6e28fa64deecbf158c8",
+    "review-only/RW-3798c25a10426c32/MarketDays.pdf": "3798c25a10426c32dd6d3f5da894b4c4e051b011a365ed1ac41590cf76dc1698",
+    "review-only/RW-d21130a35d9da89c/RTsummer96.pdf": "d21130a35d9da89ce8d81c9774b7ac085209bf01afe4cb2603871bd499814ce7"
+  },
+  "consolidated_exact_duplicate": {
+    "old_path": "sources/8e6b176171c9/Ipswich and the Bremer Music Scene.pdf",
+    "canonical_path": "collection/RW-8e6b176171c9ccec/Ipswich and the Bremer Music Scene.pdf",
+    "sha256": "8e6b176171c9ccecb6592408b82636232dd69d9102f920a57884267d85805f0a"
+  },
+  "updated_registers_and_navigation": [
+    "README.txt",
+    "START_HERE.html",
+    "manifest.json",
+    "metadata/collection-index.csv",
+    "metadata/collection-index.json",
+    "metadata/picture-ipswich-crosswalk.csv",
+    "navigation/geography.csv",
+    "source-manifest.csv"
+  ],
+  "keyword_occurrences_retained": 517
+}

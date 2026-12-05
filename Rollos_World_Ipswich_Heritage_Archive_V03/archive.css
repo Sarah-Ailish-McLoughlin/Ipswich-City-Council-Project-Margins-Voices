@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html{background:#f8f5ed;color:#221d1a}
+body{margin:0;font:18px/1.75 system-ui,sans-serif}a{color:#59310e;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #8b210a;outline-offset:4px}main,.wrap{max-width:74rem;margin:auto;padding:1rem clamp(1rem,5vw,3.5rem)}
+h1,h2,h3{line-height:1.16;text-wrap:balance}h1{font-size:clamp(2rem,5vw,4.8rem);max-width:19ch}
+h2{margin-top:2rem}p,li,dd{max-width:74ch}li{margin:.35em 0}dd{margin:0 0 .8em}dt{font-weight:700}
+.site-nav,.site-footer{background:#eadeca;border-bottom:1px solid #9d8a6c}
+.site-nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1rem;list-style:none;margin:0;padding:0}
+.site-nav a{display:inline-block;padding:.3em 0}.site-footer{margin-top:3rem}
+.skip{position:absolute;left:-200vw}.skip:focus{left:1rem;top:1rem;z-index:10;background:white;padding:.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.card{padding:1.1rem;border:1px solid #9d8a6c;border-radius:.3rem;background:#fffdf8;min-width:0;overflow-wrap:anywhere}
+.card h2,.card h3{margin:.3rem 0 .7rem}.card img{max-width:100%;height:auto;max-height:30rem;object-fit:contain;object-position:left}
+figure{margin:0}.scope{border-left:.3rem solid #7d4128;padding:.35rem .8rem;background:#f1e5d7}
+.shelf{overflow-wrap:anywhere}.tight{margin-block:.5rem}.meta{font-size:1rem}.bremer-main{max-width:none;padding:0}

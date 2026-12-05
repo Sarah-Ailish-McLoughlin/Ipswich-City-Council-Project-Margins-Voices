@@ -1,0 +1,33 @@
+Rollo’s World — Ipswich Integrated Heritage Archive V03
+Verification report · 5 December 2026
+
+PASS  Offline dependency and navigation checks for eight HTML pages,
+      including styles, gallery images, skip links and chapter anchors.
+      All rendering resources are local. Interactive browser checks were unavailable.
+PASS  295 relative HTML/CSS reference occurrences resolved, including HTML anchors.
+      8 optional external link occurrences preserved.
+PASS  20 valid image files decoded, including 5 selected historical images
+      and 15 inherited transcript page images. 7 PDFs parsed.
+PASS  29 catalogue records matched local bytes and rights records.
+      Original historical gallery bytes match the master and supplied extracts.
+      No exact duplicate image, PDF or DOCX payloads. One identical V02 PDF
+      alias was consolidated under stable identity RW-8e6b176171c9ccec.
+PASS  All twelve source chapter bodies retained in order and source CSS unchanged.
+      Contemporary editorial illustrations remain identified in the supplied narrative.
+PASS  Transcript CC BY 4.0 confirmed on page 16 of the original PDF.
+      Family authorship, publisher/custodian, source institution and recorded
+      contributor credits retained. Other item rights remain unconfirmed.
+PASS  26 Picture Ipswich rows preserve search leads and evidence IDs.
+      Institutional item matches and ingestion requirements remain unverified.
+PASS  ZIP readback, CRC, and SHA-256 manifest checked for 58 files.
+      The manifest omits its own checksum.
+
+The gallery is regional 4ZZZ context. The direct Ipswich records identify oral
+testimony about local events and sites. No independently identified Ipswich
+photograph or poster was verified. See README.txt and metadata/visual-reconciliation.json
+for other unresolved rights, item matches, place spellings and historical leads.
+
+Supplement verification
+The public-record findings are included under metadata. Both navigation links,
+the revised manifest and archive integrity were verified for 59 files.
+The historical payload and its source bytes are identical to V03.

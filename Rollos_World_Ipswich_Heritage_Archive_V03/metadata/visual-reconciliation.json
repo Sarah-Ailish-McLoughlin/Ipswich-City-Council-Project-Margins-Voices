@@ -1,0 +1,111 @@
+{
+  "inputs": {
+    "extracted_posters": 22,
+    "extracted_radio_times_images": 120,
+    "master_catalogue_records_screened": 562,
+    "master_rich_media_records_screened": 480,
+    "baseline_keyword_occurrences": 517
+  },
+  "gallery": [
+    {
+      "asset_id": "RW-4b4dca0f54db1df8",
+      "classification": "REGIONAL_HISTORICAL_CONTEXT",
+      "sha256": "4b4dca0f54db1df89d01bdc0612bfbb7bb31bd57583e68474b5dd3d9601cce09",
+      "relative_path": "collection/RW-4b4dca0f54db1df8/4zzz_1985-10-19_octobanana_university-of-queensland_brisbane_p01_poster.png",
+      "verification": "Exact SHA-256 match with master collection; source image and context checked.",
+      "chapter": "bz-radio"
+    },
+    {
+      "asset_id": "RW-a840c51eaf9fc63a",
+      "classification": "REGIONAL_HISTORICAL_CONTEXT",
+      "sha256": "a840c51eaf9fc63afd8c5747919fcb56baf4140e4bccc4be47f4cb28d380e57b",
+      "relative_path": "collection/RW-a840c51eaf9fc63a/4zzz_1990-03-09_to_11_zed-a-stroika-radiothon_paint-factory_brisbane_p03_poster.png",
+      "verification": "Exact SHA-256 match with master collection; source image and context checked.",
+      "chapter": "bz-radio"
+    },
+    {
+      "asset_id": "RW-88bc3414a630bd97",
+      "classification": "REGIONAL_HISTORICAL_CONTEXT",
+      "sha256": "88bc3414a630bd976757138c4fec6b06eb6b0626f4b349dbeee5f8b42bb49a7e",
+      "relative_path": "collection/RW-88bc3414a630bd97/4zzz_radio-times_1989-12_p03_page-scan_anniversary.png",
+      "verification": "Exact SHA-256 match with master collection; source image and context checked.",
+      "chapter": "bz-radio"
+    },
+    {
+      "asset_id": "RW-4e1526e1796b80e4",
+      "classification": "REGIONAL_HISTORICAL_CONTEXT",
+      "sha256": "4e1526e1796b80e4493575b6cfd984e9074339810378c87850acfe3e9ef83c84",
+      "relative_path": "collection/RW-4e1526e1796b80e4/4zzz_radio-times_1990-05_p04_page-scan_radiothon.png",
+      "verification": "Exact SHA-256 match with master collection; source image and context checked.",
+      "chapter": "bz-radio"
+    },
+    {
+      "asset_id": "RW-21b664fa0567d6c8",
+      "classification": "REGIONAL_HISTORICAL_CONTEXT",
+      "sha256": "21b664fa0567d6c8ae170386999cc83f2c1dc3c8c2fd2205e898c1a3164d84ba",
+      "relative_path": "collection/RW-21b664fa0567d6c8/bad-ronald-4zzz-live-to-air-1989-bandcamp.png",
+      "verification": "Exact SHA-256 match with master collection; source image and context checked.",
+      "chapter": "bz-radio"
+    }
+  ],
+  "editorial_series": {
+    "record_id": "BREMER-ZINE-GRAPHICS",
+    "classification": "CONTEMPORARY_EDITORIAL_ILLUSTRATION",
+    "local_path": "bremer.html",
+    "chapter_ids": [
+      "bz-roots",
+      "bz-coal",
+      "bz-stage",
+      "bz-scut",
+      "bz-sound",
+      "bz-toy",
+      "bz-park",
+      "bz-record",
+      "bz-live",
+      "bz-radio",
+      "bz-after",
+      "bz-legacy"
+    ],
+    "basis": "Contemporary digital graphics retained as supplied in the Bremer editorial HTML and CSS."
+  },
+  "unresolved": [
+    {
+      "candidate": "Queensland Times Queens Park coverage and Robert Moore artwork",
+      "classification": "UNRESOLVED",
+      "evidence_records": [
+        "BREMER-E08",
+        "BREMER-E16"
+      ],
+      "decision": "Testimony supports the lead; original images and credits are not supplied."
+    },
+    {
+      "candidate": "Toywatchers / Toy Watches artwork, band photos and film; Pin-Ups, The Colours, The Set, Bad Habit and Scut images",
+      "classification": "UNRESOLVED",
+      "evidence_records": [
+        "BREMER-E02",
+        "BREMER-E05",
+        "BREMER-E06",
+        "BREMER-E10",
+        "BREMER-E14",
+        "BREMER-E15"
+      ],
+      "decision": "No supplied image identity confidently matched to these subjects; retain only supported testimony and holding references."
+    },
+    {
+      "candidate": "The Bremer Beat and The Skeletones original objects",
+      "classification": "UNRESOLVED",
+      "evidence_records": [
+        "BREMER-E15",
+        "BREMER-E17"
+      ],
+      "decision": "Inherit SLQ guide references. No original digital assets or confirmed item permissions supplied."
+    },
+    {
+      "candidate": "Ipswich performances by Brentyn Rollason",
+      "classification": "UNRESOLVED",
+      "evidence_records": [],
+      "decision": "Bad Ronald artwork establishes the common 4ZZZ setting for regional comparison; direct Ipswich documentation is unconfirmed."
+    }
+  ],
+  "selection_rule": "Exact SHA-256/filename matches supplied identity. Entity and page references establish relevance. Further contextual imagery omitted when it adds no evidenced connection."
+}
