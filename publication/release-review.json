@@ -1,0 +1,31 @@
+{
+  "work": "Margins & Voices — Ipswich Reflections",
+  "repository": "https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices",
+  "source_commit": "11d01ed7c0fe4bccb131884e6cfb089dd6b48278",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Offline Start Here",
+      "path": "Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/START_HERE.html"
+    },
+    {
+      "label": "V05 catalogue manifest",
+      "path": "Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/manifest.json"
+    },
+    {
+      "label": "Original creator citation instructions",
+      "path": "Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/CITATION.cff"
+    },
+    {
+      "label": "Licence for covered educational content",
+      "path": "Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/LICENSE.md"
+    },
+    {
+      "label": "Item rights and exclusions",
+      "path": "Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/RIGHTS.md"
+    }
+  ],
+  "rights_scope": "The applicant authorised CC BY 4.0 for covered original educational content. Family heritage, third-party material and individual credits follow their own records.",
+  "release_conditions": "Use the existing V05 catalogue and checksum manifest to select only cleared material. Confirm collection-level author credit before promoting its CFF or creating Zenodo metadata."
+}
